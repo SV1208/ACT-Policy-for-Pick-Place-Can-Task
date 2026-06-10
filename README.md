@@ -1,14 +1,13 @@
-# ACT Policy for Pick-Place Can Task
+# Transformer Encoder Decoder Policy for Pick-Place Can Task
 
 [![Video](https://img.youtube.com/vi/ONxy0XsyG9Q/0.jpg)](https://www.youtube.com/watch?v=ONxy0XsyG9Q)
 
-This project implements the **Action Chunking with Transformers (ACT)** policy for robotic manipulation, specifically trained on the PickPlaceCan task from the robosuite environment.
+This project implements the **Transformer Encoder Decoder** policy for robotic manipulation, specifically trained on the PickPlaceCan task from the robosuite environment.
 
-### Note: I have not implemented the ensembling thing they are doing in the paper
 
 ## Overview
 
-ACT is a transformer-based imitation learning approach that predicts sequences of actions (action chunks) from observation sequences. Instead of predicting one action at a time, the model predicts multiple future actions in a single forward pass, which can improve policy stability and performance.
+This is a transformer-based imitation learning approach that predicts sequences of actions (action chunks) from observation sequences. Instead of predicting one action at a time, the model predicts multiple future actions in a single forward pass, which can improve policy stability and performance.
 
 ### Key Features
 
